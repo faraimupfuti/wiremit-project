@@ -1,0 +1,6 @@
+{
+  "customer": {"name": "Farai Mupfuti", "greeting": "Good morning"},
+  "balance": 1240.50,
+  "card": {"name": "Wiremit Visa", "lastFour": "4417", "expiry": "08/29", "status": "Active"},
+  "identityStatus": "Not started"
+}

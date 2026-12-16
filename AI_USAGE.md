@@ -1,3 +1,3 @@
 # AI tool usage disclosure
 
-No AI has been used to build the entire flutter project. 
+No AI was used in the development of this project
